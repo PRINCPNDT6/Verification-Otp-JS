@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Verify- OTP</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>Verify- with OTP</h1>
+    <div class="container">
+        <div class="send-otp otp-box">
+             <input type="text" id="input" placeholder="Enter Email/Mobile:" >
+             <button id="snd-Otp-Btn">Send OTP</button>
+             <p id="alert-para" style="display: none;">Please Enter Mobile/Email:</p>
+        </div>
+        <div class="verify-otp otp-box "  style="display:none;" id="verify-Section">
+            <input type="text" id="verify" placeholder="Enter OTP">
+            <button id="verify-otp-Btn">Verify OTP</button>
+            <p id="emptyOtp" style="display: none;">Please Enter OTP</p>
+            <p id="invalidOtp" style="display: none;">Invalid OTP:</p>
+            <p id="ValidOtp" style="display: none;">Varification SucessFull:</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

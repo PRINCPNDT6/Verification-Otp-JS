@@ -1,0 +1,56 @@
+body{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.container{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background-color: rgb(86, 76, 224);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px;
+    width: 70%;
+    height: 200px;
+    
+}
+
+.otp-box{
+    margin: 10px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    
+    
+}
+
+input[type=text]{
+    border: none;
+    border-radius: 3px;
+    margin: 5px;
+    height: 20px;
+    box-shadow: 1px 1px 10px;
+    
+}
+
+button{
+    width: 90px;
+    height: 25px;
+    text-align: center;
+    background-color: chartreuse;
+    border: none;
+    border-radius: 10px;
+    box-shadow: 1px 1px 10px;
+
+
+
+
+}
+
+.verify-otp{
+    /* display: none; */
+}
